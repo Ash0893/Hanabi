@@ -39,12 +39,12 @@ There are spirit seals keeping Ren's memories locked away. If you break enough o
 
 
 ```
-git clone https://github.com/lilithCode/hanabi.git
+git clone https://github.com/Ash0893/Hanabi.git
 cd hanabi
 ./hanabi.sh
 ```
 
-Or download `hanabi` from the [releases page](https://github.com/lilithCode/hanabi/releases) and run it:
+Or download `hanabi` from the [releases page](https://github.com/Ash0893/Hanabi/releases) and run it:
 
 ```
 chmod +x hanabi
